@@ -15,6 +15,19 @@ I enjoy building software that combines well-engineered systems with algorithms 
 | **[MobileNetV2 Model Compression](https://github.com/lazarsalt1441/CS6886_Assignment2)** | Quantization, knowledge distillation, pruning and Huffman coding experiments. Achieved 25.24× compression with 90.36% CIFAR-10 accuracy, versus a 95.11% FP32 baseline. |
 | **[CPU Attention Optimization](https://github.com/lazarsalt1441/CS6886_Assignment5)** | Tiled online attention and multithreaded C/OpenMP kernels, benchmarked on Apple M1 with independent numerical validation. |
 
+## Additional projects & coursework
+
+Selected work from my earlier GitHub account, [lazarsalt14](https://github.com/lazarsalt14).
+
+| Project | What it demonstrates |
+| --- | --- |
+| **[Learning to Reweight Examples (L2RW)](https://github.com/lazarsalt14/Bonus_Project_EE23B049)** | Replication of the ICML 2018 meta-learning method using a NumPy MLP, comparing reweighting against classical ML and neural baselines under class imbalance and label noise. Includes experiments, figures and a report. |
+| **[Computer Network Traffic Simulation](https://github.com/lazarsalt14/commnets_assignment6)** | Python network-topology and traffic-flow simulator with animated visualizations, statistical summaries and performance plots. |
+| **[Applied Programming Lab](https://github.com/lazarsalt14/EE2703-APL)** | Matrix multiplication, SPICE-style circuit solving, data estimation, keyboard optimization, Cython acceleration and sound localization. |
+| **[Numerical Methods in C](https://github.com/lazarsalt14/ee1103-coursework)** | Gaussian elimination, nonlinear root finding, spline interpolation, ODE solvers, time-series analysis and linked-list sorting. |
+| **[Digital Design & Microprocessor Lab](https://github.com/lazarsalt14/EE2016_lab)** | Verilog adders, clock dividers, Wallace-tree multiplication, simulation testbenches and microprocessor experiments. |
+| **[Network Packet Analysis & Ethernet Messaging](https://github.com/lazarsalt14/tech_app)** | Python/Scapy coursework on Ethernet frame transmission and reception, and 802.11 packet-capture analysis. |
+
 ## Experience & research
 
 - **Goldman Sachs:** Software engineering internship, working with Java, Spring Boot, React, TypeScript, GraphQL and automated testing.
